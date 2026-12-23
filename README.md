@@ -47,7 +47,7 @@ IT practitioner and computer science graduate (**S.Kom., M.Kom.**) working in **
 
 | Project | Domain | Scope & Stack |
 | :--- | :--- | :--- |
-| **[3D Personal Portfolio](https://muhammaddickyimansyah.vercel.app)** | Web & AI Integration | 3D web portfolio deployed on Vercel with Vercel Web Analytics, SMTP contact form, and multi-provider AI assistant (Gemini, Groq, OpenRouter APIs). |
+| **[Personal Portfolio](https://muhammaddickyimansyah.vercel.app)** | Web & AI Integration | Web portfolio deployed on Vercel with Vercel Web Analytics, SMTP contact form, and multi-provider AI assistant (Gemini, Groq, OpenRouter APIs). |
 | **Scrapbot** | Web & Data Pipeline | Web scraping and dataset labeling platform built with Laravel, React, MySQL, Backblaze & RustFS S3 storage, and Gemini API. |
 | **Batik Besurek Classification System** | Computer Vision | MATLAB-based CNN system (ResNet-50 with Squeeze-and-Excitation blocks and Grad-CAM) for *Batik Tulis* and *Batik Printing* Besurek Bengkulu, paired with Python image augmentation. |
 | **[dashboard_stanford40](https://github.com/dicky1207/dashboard_stanford40)** | Computer Vision | Published GitHub repository for computer vision work. |
