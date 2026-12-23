@@ -1,8 +1,8 @@
 <div align="center">
 
-# Muhammad Dicky Imansyah, S.Kom., M.Kom.
+# Muhammad Dicky Imansyah
 
-**Network & Telecommunications · Full-Stack Web Development · Computer Vision**  
+**Network & Telecommunications · Full-Stack Software Engineer · AI Researcher**  
 <sub>Bengkulu, Indonesia</sub>
 
 <br />
@@ -35,8 +35,8 @@ IT practitioner and computer science graduate (**S.Kom., M.Kom.**) working in **
 
 | Field | Details |
 | :--- | :--- |
-| **Current Role** | Staff, UPT Pusat Komputer — Divisi Jaringan & Telekomunikasi, Universitas Dehasen Bengkulu *(previously Staf Laboran)* |
-| **Education** | Master of Computer (**M.Kom.**), Universitas Putra Indonesia (2026) · Bachelor of Computer (**S.Kom.**) |
+| **Current Role** | Staff, UPT Pusat Komputer — Divisi Jaringan & Telekomunikasi, Universitas Dehasen Bengkulu |
+| **Education** | Universitas Putra Indonesia (2026) · Master of Computer (**M.Kom.**), Universitas Dehasen Bengkulu (2024) · Bachelor of Computer (**S.Kom.**) |
 | **Research Profile** | [ORCID `0009-0001-8006-8608`](https://orcid.org/0009-0001-8006-8608) |
 | **Technical Writing** | [iman1207.blogspot.com](https://iman1207.blogspot.com/) |
 | **Contact** | Available via the contact form at [muhammaddickyimansyah.vercel.app](https://muhammaddickyimansyah.vercel.app) |
