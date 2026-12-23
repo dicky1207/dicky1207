@@ -70,14 +70,14 @@ IT practitioner and computer science graduate (**S.Kom., M.Kom.**) working in **
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=dicky1207&show_icons=true&theme=dark_github&border_radius=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api?username=dicky1207&show_icons=true&theme=light_github&border_radius=8" />
-    <img height="165" alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=dicky1207&show_icons=true&theme=transparent&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/stats-light.svg" />
+    <img height="175" alt="GitHub Stats" src="./assets/stats-light.svg" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dicky1207&layout=compact&theme=dark_github&border_radius=8" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=dicky1207&layout=compact&theme=light_github&border_radius=8" />
-    <img height="165" alt="Top Languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=dicky1207&layout=compact&theme=transparent&hide_border=true" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/langs-light.svg" />
+    <img height="175" alt="Top Languages" src="./assets/langs-light.svg" />
   </picture>
 </div>
 
