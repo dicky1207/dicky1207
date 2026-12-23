@@ -17,10 +17,10 @@
   <a href="https://iman1207.blogspot.com/">
     <img src="https://img.shields.io/badge/IT_Blog-0F172A?style=flat-square&logo=blogger&logoColor=FF5722" alt="IT Blog" />
   </a>
-  <a href="https://linkedin.com/in/muhammad-dicky-imansyah">
+  <a href="https://linkedin.com/in/muhammad-dicky-imansyah12">
     <img src="https://img.shields.io/badge/LinkedIn-0F172A?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/_monarch12/">
+  <a href="https://instagram.com/_imansyah.12/">
     <img src="https://img.shields.io/badge/Instagram-0F172A?style=flat-square&logo=instagram&logoColor=E4405F" alt="Instagram" />
   </a>
 </p>
